@@ -2,7 +2,7 @@ export const profile = {
   name: "A71n",
   title: "Offensive Security & AI Research",
   tagline:
-    "I break AI systems and hack your webapps before a hacker gets you — ethically, of course.",
+    "I break AI systems and hack your webapps before a hacker gets you, ethically of course.",
   location: "India",
   email: "ajinisadev@proton.me",
   website: "https://ajin.is-a.dev",
@@ -26,10 +26,10 @@ export const experience: Experience[] = [
     company: "SATARK AI",
     role: "Jr. Research",
     location: "India",
-    period: "2025 — PRESENT",
+    period: "2025 - PRESENT",
     url: "https://dev.satark.live",
     points: [
-      "Part of the team building India's first sovereign cybersecurity model — hired to break it before anyone else can.",
+      "Part of the team building India's first sovereign cybersecurity model, hired to break it before anyone else can.",
       "Jailbreaks, prompt injections, guardrail bypasses: if an AI can be talked into misbehaving, I find the words. 50+ companies secured along the way.",
     ],
   },
@@ -41,7 +41,7 @@ export const previousExperience: Experience[] = [
     role: "Senior Penetration Tester",
     location: "India",
     points: [
-      "Broke into fintech, healthcare, and edtech web apps, and reviewed cloud configurations on AWS — legally, on invitation, and always with a report at the end.",
+      "Broke into fintech, healthcare, and edtech web apps, and reviewed cloud configurations on AWS, legally, on invitation, and always with a report at the end.",
     ],
   },
   {
@@ -49,7 +49,7 @@ export const previousExperience: Experience[] = [
     role: "Senior Penetration Tester",
     location: "India",
     points: [
-      "25+ companies secured across web app and cloud engagements — recon, exploit, report, retest, repeat.",
+      "25+ companies secured across web app and cloud engagements: recon, exploit, report, retest, repeat.",
     ],
   },
 ];
@@ -64,7 +64,7 @@ export const projects: Project[] = [
   {
     name: "Blind SSRF via Webhook Subscription URLs",
     description:
-      "When a SaaS trusts your callback a little too much — hunting blind SSRF through webhook subscriptions, written up on Medium.",
+      "When a SaaS trusts your callback a little too much: hunting blind SSRF through webhook subscriptions, written up on Medium.",
     url: "https://medium.com/@ajinisadev/blind-ssrf-via-webhook-subscription-urls-when-a-saas-trusts-your-callback-too-much-987f62884693",
   },
   {
@@ -82,7 +82,7 @@ export const projects: Project[] = [
 ];
 
 export const education = {
-  headline: "CPT — Certified Penetration Tester",
+  headline: "CPT: Certified Penetration Tester",
   subline: "plus the certs below, collected like achievement badges",
   sources:
     "The real curriculum: Elder Pliny's jailbreaks, 3am X threads, Medium write-ups, and other people's bug bounty reports.",
@@ -135,11 +135,11 @@ export const certifications: Certification[] = [
   },
 ];
 
-export const skillsDescription = "I make sure your AI doesn't help someone build a nuke in their garage. Days are spent jailbreaking models, red-teaming guardrails, and hunting vulnerabilities — and building the tooling to do it: scanners, recon kits, whatever the job needs. Also at home in the cloud: reviewing AWS IAM policies, exposed storage, and network boundaries for the misconfigurations that turn into breaches.";
+export const skillsDescription = "I make sure your AI doesn't help someone build a nuke in their garage. Days are spent jailbreaking models, red-teaming guardrails, and hunting vulnerabilities, and building the tooling to do it: scanners, recon kits, whatever the job needs. Also at home in the cloud: reviewing AWS IAM policies, exposed storage, and network boundaries for the misconfigurations that turn into breaches.";
 
 export const hosted = {
   event: "0xChai Break",
   org: "Web3 Kerala",
-  detail: "A Web3 networking meetup in Palakkad — chai, community, and a room full of builders.",
+  detail: "A Web3 networking meetup in Palakkad: chai, community, and a room full of builders.",
   url: "https://x.com/Web3_kerala/status/1893277059469734290",
 };
