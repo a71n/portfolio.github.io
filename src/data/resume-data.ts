@@ -30,7 +30,7 @@ export const experience: Experience[] = [
     url: "https://dev.satark.live",
     points: [
       "Part of the team building India's first sovereign cybersecurity model, hired to break it before anyone else can.",
-      "Jailbreaks, prompt injections, guardrail bypasses: if an AI can be talked into misbehaving, I find the words. 50+ companies secured along the way.",
+      "Jailbreaks, prompt injections, guardrail bypasses: if an AI can be talked into misbehaving, I find the words. 20+ client deployments secured along the way.",
     ],
   },
 ];
@@ -49,7 +49,7 @@ export const previousExperience: Experience[] = [
     role: "Senior Penetration Tester",
     location: "India",
     points: [
-      "25+ companies secured across web app and cloud engagements: recon, exploit, report, retest, repeat.",
+      "50+ applications tested across web app and cloud engagements: recon, exploit, report, retest, repeat.",
     ],
   },
 ];
