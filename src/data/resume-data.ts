@@ -1,6 +1,6 @@
 export const profile = {
   name: "A71n",
-  title: "Jr. Research & Offensive Security",
+  title: "Offensive Security & AI Research",
   tagline:
     "I break AI systems and hack your webapps before a hacker gets you — ethically, of course.",
   location: "India",
@@ -38,18 +38,18 @@ export const experience: Experience[] = [
 export const previousExperience: Experience[] = [
   {
     company: "REX CYBER SOLUTIONS",
-    role: "Security Analyst",
+    role: "Senior Penetration Tester",
     location: "India",
     points: [
-      "Broke into fintech, healthcare, and edtech web apps — legally, on invitation, and always with a report at the end.",
+      "Broke into fintech, healthcare, and edtech web apps, and reviewed cloud configurations on AWS — legally, on invitation, and always with a report at the end.",
     ],
   },
   {
     company: "CYBER LEAP",
-    role: "Security Analyst",
+    role: "Senior Penetration Tester",
     location: "India",
     points: [
-      "25+ companies secured across web app engagements — recon, exploit, report, retest, repeat.",
+      "25+ companies secured across web app and cloud engagements — recon, exploit, report, retest, repeat.",
     ],
   },
 ];
@@ -135,7 +135,7 @@ export const certifications: Certification[] = [
   },
 ];
 
-export const skillsDescription = "I make sure your AI doesn't help someone build a nuke in their garage. Days are spent jailbreaking models, red-teaming guardrails, and hunting vulnerabilities — and building the tooling to do it: scanners, recon kits, whatever the job needs.";
+export const skillsDescription = "I make sure your AI doesn't help someone build a nuke in their garage. Days are spent jailbreaking models, red-teaming guardrails, and hunting vulnerabilities — and building the tooling to do it: scanners, recon kits, whatever the job needs. Also at home in the cloud: reviewing AWS IAM policies, exposed storage, and network boundaries for the misconfigurations that turn into breaches.";
 
 export const hosted = {
   event: "0xChai Break",
